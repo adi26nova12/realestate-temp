@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SOLARA Residence — A place to return to</title>
+<meta name="description" content="A boutique gated community of 24 residences on the Costa del Sol, designed around privacy, wellbeing and timeless Mediterranean living.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Pinyon+Script&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="is-loading">
+<!-- ═══════════════════════════════════════════════════════ PRELOADER -->
+<div class="preloader" id="preloader">
+  <span class="pre__frame" aria-hidden="true"></span>
+  <!-- oversized ghosted script sitting behind the lockup -->
+  <span class="pre__watermark" aria-hidden="true">Estepona</span>
+  <svg class="pre__mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <g stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M32 8 C 27 18, 27 22, 32 30 C 37 22, 37 18, 32 8 Z"/>
+      <path d="M32 56 C 27 46, 27 42, 32 34 C 37 42, 37 46, 32 56 Z"/>
+      <path d="M8 32 C 18 27, 22 27, 30 32 C 22 37, 18 37, 8 32 Z"/>
+      <path d="M56 32 C 46 27, 42 27, 34 32 C 42 37, 46 37, 56 32 Z"/>
+      <path d="M15 15 C 24 18, 27 21, 29 29 C 21 27, 18 24, 15 15 Z"/>
+      <path d="M49 49 C 40 46, 37 43, 35 35 C 43 37, 46 40, 49 49 Z"/>
+      <path d="M49 15 C 46 24, 43 27, 35 29 C 37 21, 40 18, 49 15 Z"/>
+      <path d="M15 49 C 18 40, 21 37, 29 35 C 27 43, 24 46, 15 49 Z"/>
+    </g>
+  </svg>
+  <span class="pre__side pre__side--l">Costa</span>
+  <span class="pre__side pre__side--r">Del Sol</span>
+  <div class="pre__lockup">
+    <span class="pre__l1">Solara</span>
+    <span class="pre__l2">Residence</span>
+    <span class="pre__script">Estepona</span>
+  </div>
+  <div class="pre__line" aria-hidden="true"><i></i></div>
+  <div class="pre__foot">
+    <span>Solara Residence</span>
+    <span>A place to return to.</span>
+  </div>
+</div>
+<!-- ═══════════════════════════════════════════════════════ CURSOR -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <div class="cursor__dot"></div>
+  <div class="cursor__label"></div>
+</div>
+<!-- ═══════════════════════════════════════════════════════ NAV -->
+<header class="nav" id="nav">
+  <!-- Rotating seal: the ring of type spins, the flower stays put -->
+  <a class="seal" href="#top" aria-label="Solara Residence — home">
+    <svg class="seal__ring" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+      <text><textPath href="#sealPath" startOffset="0">Solara Residence · Solara Residence · </textPath></text>
+    </svg>
+    <svg class="seal__mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M32 8 C 27 18, 27 22, 32 30 C 37 22, 37 18, 32 8 Z"/>
+        <path d="M32 56 C 27 46, 27 42, 32 34 C 37 42, 37 46, 32 56 Z"/>
+        <path d="M8 32 C 18 27, 22 27, 30 32 C 22 37, 18 37, 8 32 Z"/>
+        <path d="M56 32 C 46 27, 42 27, 34 32 C 42 37, 46 37, 56 32 Z"/>
+        <path d="M15 15 C 24 18, 27 21, 29 29 C 21 27, 18 24, 15 15 Z"/>
+        <path d="M49 49 C 40 46, 37 43, 35 35 C 43 37, 46 40, 49 49 Z"/>
+        <path d="M49 15 C 46 24, 43 27, 35 29 C 37 21, 40 18, 49 15 Z"/>
+        <path d="M15 49 C 18 40, 21 37, 29 35 C 27 43, 24 46, 15 49 Z"/>
+      </g>
+    </svg>
+  </a>
+  <nav class="nav__links">
+    <a href="#residences" class="nav__lead">Select<br>a residence</a>
+    <a href="#" data-open-modal>Book a call</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <i></i><i></i>
+  </button>
+</header>
+<!-- ═══════════════════════════════════════════════════════ FULLSCREEN MENU -->
+<div class="menu" id="menu" aria-hidden="true">
+  <button class="menu__close" id="menuClose" aria-label="Close menu">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 8 L32 32 M32 8 L8 32" stroke="currentColor" stroke-width="1.2"/></svg>
+  </button>
+  <nav class="menu__nav">
+    <a href="#top"        data-menu-link><span>Home</span></a>
+    <a href="#residences" data-menu-link><span>Residences</span></a>
+    <a href="#amenities"  data-menu-link><span>Amenities</span></a>
+    <a href="#location"   data-menu-link><span>Location</span></a>
+    <a href="#contact"    data-menu-link><span>Contact</span></a>
+    <a href="#" data-menu-link data-open-modal><span>Book a call</span></a>
+  </nav>
+  <div class="menu__foot">
+    <a href="tel:+34655408648">+34 655 408 648</a>
+    <div class="menu__social">
+      <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+    </div>
+  </div>
+</div>
+<main id="top">
+<!-- ───────────────────────────────────────────────── A. HERO -->
+<section class="hero" data-section data-tone="dark" data-label="Hero">
+  <!-- Concentric outline arches that trail the reveal -->
+  <span class="ghostarch ghostarch--b" aria-hidden="true"></span>
+  <span class="ghostarch ghostarch--a" aria-hidden="true"></span>
+  <!-- THE ARCH WINDOW.
+       Grows from a small bottom-centred doorway to the full viewport. The
+       media is background-size:cover on the arch itself, so widening the
+       arch naturally pulls the scene back — the same zoom-out the reveal has. -->
+  <div class="archway" id="arch">
+    <div class="hero__bg">
+      <div class="media media--fill is-active" data-img="hero-day"   data-hero-layer="day"><div class="media__inner"></div></div>
+      <div class="media media--fill"           data-img="hero-night" data-hero-layer="night"><div class="media__inner"></div></div>
+      <div class="hero__scrim"></div>
+    </div>
+    <button class="hotspot" style="left:27%; top:88%" aria-label="View the gardens"><i></i></button>
+    <button class="hotspot" style="left:57%; top:96%" aria-label="View the pool deck"><i></i></button>
+  </div>
+  <!-- Hero UI — fades up once the arch has opened -->
+  <div class="hero__ui">
+    <h1 class="hero__title">
+      <span class="ht ht--name" data-chars>Solara</span>
+      <span class="ht ht--res" data-chars>Residence</span>
+      <span class="ht ht--script" data-chars>Estepona</span>
+    </h1>
+    <div class="hero__row">
+      <span class="hero__aside hero__aside--l">A place</span>
+      <span class="toggle" id="dayNight" role="group" aria-label="Toggle day or night view">
+        <button class="toggle__opt is-on" data-mode="day">By day</button>
+        <i></i>
+        <button class="toggle__opt" data-mode="night">By night</button>
+      </span>
+      <span class="hero__aside hero__aside--r">to return to</span>
+    </div>
+  </div>
+  <!-- Left rail: section number, travelling line, scroll label -->
+  <div class="rail" aria-hidden="true">
+    <span class="rail__num" id="railNum">00</span>
+    <span class="rail__line"><i></i></span>
+    <span class="rail__label">Scroll</span>
+  </div>
+</section>
+<!-- ───────────────────────────────────────────────── B. INTRO STRIP -->
+<section class="marquee" data-section data-tone="light" data-label="Costa del Sol" aria-hidden="true">
+  <div class="marquee__track" id="marqueeTrack">
+    <div class="marquee__set">
+      <span>Estepona</span><i>·</i><span>Costa del Sol</span><i>·</i><span>Spain</span><i>·</i><span>A place to live — and return to, year after year</span><i>·</i>
+    </div>
+  </div>
+</section>
+<!-- ── ARCH WIPE → the next section's field rises as a dome ──
+     Reusable: set --wipe-to / --wipe-ink and swap the curved label. -->
+<div class="wipe" data-wipe style="--wipe-to:var(--plum); --wipe-ink:#fff" aria-hidden="true">
+  <div class="wipe__dome">
+    <svg class="wipe__type" viewBox="0 0 1000 210" preserveAspectRatio="xMidYMin meet">
+      <defs><path id="domeArc" d="M 30,200 A 520,300 0 0 1 970,200" fill="none"/></defs>
+      <text text-anchor="middle">
+        <textPath href="#domeArc" startOffset="50%">Three reasons to choose Solara</textPath>
+      </text>
+    </svg>
+    <svg class="wipe__mark" viewBox="0 0 64 64" fill="none">
+      <g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M32 8 C 27 18, 27 22, 32 30 C 37 22, 37 18, 32 8 Z"/>
+        <path d="M32 56 C 27 46, 27 42, 32 34 C 37 42, 37 46, 32 56 Z"/>
+        <path d="M8 32 C 18 27, 22 27, 30 32 C 22 37, 18 37, 8 32 Z"/>
+        <path d="M56 32 C 46 27, 42 27, 34 32 C 42 37, 46 37, 56 32 Z"/>
+        <path d="M15 15 C 24 18, 27 21, 29 29 C 21 27, 18 24, 15 15 Z"/>
+        <path d="M49 49 C 40 46, 37 43, 35 35 C 43 37, 46 40, 49 49 Z"/>
+        <path d="M49 15 C 46 24, 43 27, 35 29 C 37 21, 40 18, 49 15 Z"/>
+        <path d="M15 49 C 18 40, 21 37, 29 35 C 27 43, 24 46, 15 49 Z"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<!-- ───────────────────────────────────────────────── C. THREE REASONS (pinned) -->
+<section class="reasons" id="reasons" data-section data-tone="dark" data-label="Why Solara">
+  <div class="reasons__pin">
+    <div class="reasons__media">
+      <div class="media media--fill is-active" data-img="reason-1" data-reason-media="0"><div class="media__inner"></div></div>
+      <div class="media media--fill"           data-img="reason-2" data-reason-media="1"><div class="media__inner"></div></div>
+      <div class="media media--fill"           data-img="reason-3" data-reason-media="2"><div class="media__inner"></div></div>
+      <div class="reasons__scrim"></div>
+    </div>
+    <div class="reasons__cards">
+      <article class="reason is-active" data-reason="0">
+        <span class="reason__idx">01</span>
+        <h2 class="display" data-split-static>A real location,<br>not a rendering</h2>
+        <p>Ten minutes from the beach, fifteen from the old town, and close enough to the golf and wellness clubs to walk when the evening is kind.</p>
+        <span class="reason__kicker">Designed as a community, not a complex</span>
+      </article>
+      <article class="reason" data-reason="1">
+        <span class="reason__idx">02</span>
+        <h2 class="display" data-split-static>Built to stay,<br>not to sell</h2>
+        <p>Natural stone, deep reveals and lime-washed walls — materials chosen because they age into something better than they started as.</p>
+        <span class="reason__kicker">Designed as a community, not a complex</span>
+      </article>
+      <article class="reason" data-reason="2">
+        <span class="reason__idx">03</span>
+        <h2 class="display" data-split-static>A boutique of<br>twenty-four</h2>
+        <p>Small enough that you learn your neighbours' names. Gated, quiet, and arranged around gardens rather than corridors.</p>
+        <span class="reason__kicker">Designed as a community, not a complex</span>
+      </article>
+    </div>
+    <div class="reasons__dots" aria-hidden="true">
+      <i class="is-on"></i><i></i><i></i>
+    </div>
+    <!-- ‹ 01 —— 03 › slide counter, driven by the pin -->
+    <div class="slidecount reasons__count">
+      <span data-slide-cur>01</span>
+      <span class="slidecount__bar"><i data-slide-bar></i></span>
+      <span>03</span>
+    </div>
+  </div>
+</section>
+<!-- ── ARCH WIPE → cream ── -->
+<div class="wipe" data-wipe style="--wipe-to:var(--paper); --wipe-ink:var(--ink)" aria-hidden="true">
+  <div class="wipe__dome">
+    <svg class="wipe__type" viewBox="0 0 1000 210" preserveAspectRatio="xMidYMin meet">
+      <defs><path id="domeArc2" d="M 30,200 A 520,300 0 0 1 970,200" fill="none"/></defs>
+      <text text-anchor="middle"><textPath href="#domeArc2" startOffset="50%">A place to live — and return to</textPath></text>
+    </svg>
+    <svg class="wipe__mark" viewBox="0 0 64 64" fill="none">
+      <g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M32 8 C 27 18, 27 22, 32 30 C 37 22, 37 18, 32 8 Z"/>
+        <path d="M32 56 C 27 46, 27 42, 32 34 C 37 42, 37 46, 32 56 Z"/>
+        <path d="M8 32 C 18 27, 22 27, 30 32 C 22 37, 18 37, 8 32 Z"/>
+        <path d="M56 32 C 46 27, 42 27, 34 32 C 42 37, 46 37, 56 32 Z"/>
+        <path d="M15 15 C 24 18, 27 21, 29 29 C 21 27, 18 24, 15 15 Z"/>
+        <path d="M49 49 C 40 46, 37 43, 35 35 C 43 37, 46 40, 49 49 Z"/>
+        <path d="M49 15 C 46 24, 43 27, 35 29 C 37 21, 40 18, 49 15 Z"/>
+        <path d="M15 49 C 18 40, 21 37, 29 35 C 27 43, 24 46, 15 49 Z"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<!-- ───────────────────────────────────────────────── D. CONCEPT / MANIFESTO -->
+<section class="concept" id="concept" data-section data-tone="light" data-label="The Concept">
+  <span class="kicker concept__eyebrow">The concept</span>
+  <!-- the statement drifts left as the section passes -->
+  <div class="drift-wrap">
+    <h2 class="concept__statement drift" data-drift="-22">
+      Solara is a boutique gated community of twenty-four residences,
+      designed around privacy, wellbeing and timeless Mediterranean living
+    </h2>
+  </div>
+  <div class="media media--wide" data-img="concept" data-reveal data-parallax="0.86" data-cursor="View">
+    <div class="media__inner"></div>
+  </div>
+  <!-- decorative bougainvillea — swap for a PNG cutout, see .floral in main.css -->
+  <svg class="floral floral--br" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+    <g stroke="#4C7A34" stroke-width="2" stroke-linecap="round">
+      <path d="M150 300 C 140 240, 120 200, 80 170"/><path d="M150 300 C 160 250, 190 210, 230 185"/>
+      <path d="M150 300 C 150 250, 145 210, 150 175"/><path d="M110 230 C 90 215, 70 210, 55 215"/>
+      <path d="M190 240 C 210 225, 230 220, 245 226"/>
+    </g>
+    <g fill="currentColor">
+      <circle cx="80" cy="168" r="17"/><circle cx="56" cy="150" r="13"/><circle cx="104" cy="148" r="12"/>
+      <circle cx="70" cy="196" r="11"/><circle cx="232" cy="182" r="18"/><circle cx="256" cy="164" r="12"/>
+      <circle cx="210" cy="160" r="13"/><circle cx="246" cy="208" r="11"/><circle cx="150" cy="172" r="19"/>
+      <circle cx="128" cy="146" r="13"/><circle cx="174" cy="142" r="14"/><circle cx="150" cy="120" r="11"/>
+      <circle cx="196" cy="198" r="10"/><circle cx="102" cy="204" r="9"/>
+    </g>
+    <g fill="#F6C6E4" opacity=".85">
+      <circle cx="80" cy="168" r="6"/><circle cx="232" cy="182" r="6"/><circle cx="150" cy="172" r="6"/>
+    </g>
+  </svg>
+  <div class="concept__body">
+    <div class="concept__col">
+      <span class="section-dot" aria-hidden="true">●</span>
+      <span class="kicker" data-fade>New Golden Mile · Estepona</span>
+      <p data-fade>Solara sits on the stretch of coast between Marbella and Estepona where the hills come closest to the water. The plan gives every residence a long southern face, a terrace deep enough to eat on, and a view that ends in sea rather than in someone else's window.</p>
+      <p data-fade>There are no corridors. Paths run between the buildings through planting that will be mature before the last key is handed over.</p>
+      <a href="#residences" class="btn btn--line" data-magnetic>VIEW AVAILABLE RESIDENCES</a>
+    </div>
+    <!-- [YOUR_AMBIENT_LOOP.webm] — decorative loop; falls back to a still slot -->
+    <figure class="concept__loop" data-reveal>
+      <video class="media__inner" autoplay muted loop playsinline poster="" data-ambient>
+        <source src="assets/video/ambient-loop.webm" type="video/webm">
+        <source src="assets/video/ambient-loop.mp4"  type="video/mp4">
+      </video>
+      <figcaption>Bougainvillea, west court — 17:40</figcaption>
+    </figure>
+  </div>
+</section>
+<!-- ───────────────────────────────────── D2. NEW GOLDEN MILE -->
+<section class="gmile" data-section data-tone="light" data-label="New Golden Mile">
+  <!-- the giant title slides in from the right as the section arrives -->
+  <div class="drift-wrap gmile__titlewrap">
+    <h2 class="mega drift gmile__title" data-drift="26">New Golden Mile</h2>
+  </div>
+  <div class="gmile__grid">
+    <div class="media gmile__media" data-img="int-4" data-reveal data-parallax="0.88" data-cursor="View">
+      <div class="media__inner"></div>
+      <span class="chip" style="left:16px; bottom:16px">Terrace · south face</span>
+    </div>
+    <div class="gmile__text">
+      <span class="mega mega--ghost gmile__spain" aria-hidden="true">Spain</span>
+      <h3 class="display" data-split>Between Marbella<br>and Estepona</h3>
+      <p data-fade>Surrounded by beaches, golf courses, wellness clubs and established
+        lifestyle destinations, the project combines privacy with effortless connectivity
+        to everything essential for Mediterranean living — a location designed not around
+        movement, but around returning.</p>
+      <a class="ring" href="#residences" data-magnetic data-cursor="View">
+        <svg viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="49" stroke-dasharray="52 26"/>
+        </svg>
+        <span>View available residences</span>
+      </a>
+    </div>
+  </div>
+</section>
+<!-- ───────────────────────────────────────────────── E. LOCATION MAP -->
+<section class="map" id="location" data-section data-tone="light" data-label="Location">
+  <!-- Drifting decorative clouds -->
+  <svg class="map__cloud map__cloud--a" viewBox="0 0 420 120" fill="none" aria-hidden="true">
+    <path d="M12 92 c -14 -22 4 -46 28 -42 c 6 -26 40 -36 60 -18 c 14 -26 54 -26 68 0 c 24 -14 52 4 50 30 c 22 2 30 26 14 38 Z" stroke="currentColor" stroke-width="1"/>
+    <path d="M150 92 c 20 -6 46 -6 66 0" stroke="currentColor" stroke-width="1"/>
+  </svg>
+  <svg class="map__cloud map__cloud--b" viewBox="0 0 420 120" fill="none" aria-hidden="true">
+    <path d="M30 84 c -18 -18 -2 -46 24 -42 c 10 -30 52 -34 68 -8 c 20 -18 50 -4 52 20 c 26 4 30 30 8 38 Z" stroke="currentColor" stroke-width="1"/>
+  </svg>
+  <header class="map__head">
+    <span class="kicker" data-fade>Getting here</span>
+    <h2 class="display" data-split>Forty minutes from<br>the runway</h2>
+  </header>
+  <div class="map__stage" data-map-stage>
+    <!-- [YOUR_MAP_ROUTE_SVG] — path layer -->
+    <!-- preserveAspectRatio="none" keeps SVG user units mapped linearly onto
+         the stage box, so the HTML pin labels land exactly on the SVG pins -->
+    <svg class="map__route" viewBox="0 0 1200 520" preserveAspectRatio="none" fill="none" aria-hidden="true">
+      <defs>
+        <clipPath id="routeClip"><rect x="0" y="0" width="0" height="520" data-route-clip/></clipPath>
+      </defs>
+      <g stroke="currentColor" stroke-width="1" opacity=".35">
+        <path d="M-20 430 C 180 402, 300 448, 470 424 C 640 400, 760 344, 940 356 C 1080 366, 1160 402, 1240 388"/>
+        <path d="M-20 470 C 200 446, 340 486, 520 462 C 700 438, 820 392, 1000 404 C 1120 412, 1180 440, 1240 430"/>
+      </g>
+      <path class="map__path" clip-path="url(#routeClip)"
+            d="M120 150 C 300 120, 380 250, 540 268 C 700 286, 760 208, 900 236 C 990 254, 1020 306, 1046 344"
+            stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="7 9"/>
+    </svg>
+    <!-- [YOUR_MAP_LABELS_SVG] — pin layer -->
+    <svg class="map__pins" viewBox="0 0 1200 520" preserveAspectRatio="none" fill="none" aria-hidden="true">
+      <!-- The positioning translate and the scale animation live on separate
+           groups on purpose: GSAP rewrites the transform of whatever it
+           scales, which would displace a pin that carries its own translate.
+           The inner group is centred on (0,0), so it scales in place. -->
+      <g class="map__pin" data-pin="0" transform="translate(120,150)">
+        <g data-pin-scale><circle r="16" stroke="currentColor" stroke-width="1"/><circle r="3.5" fill="currentColor"/></g>
+      </g>
+      <g class="map__pin" data-pin="1" transform="translate(540,268)">
+        <g data-pin-scale><circle r="16" stroke="currentColor" stroke-width="1"/><circle r="3.5" fill="currentColor"/></g>
+      </g>
+      <g class="map__pin" data-pin="2" transform="translate(900,236)">
+        <g data-pin-scale><circle r="16" stroke="currentColor" stroke-width="1"/><circle r="3.5" fill="currentColor"/></g>
+      </g>
+      <g class="map__pin map__pin--home" data-pin="3" transform="translate(1046,344)">
+        <g data-pin-scale>
+          <circle r="24" stroke="currentColor" stroke-width="1"/>
+          <circle r="14" stroke="currentColor" stroke-width="1"/>
+          <circle r="5" fill="currentColor"/>
+        </g>
+      </g>
+    </svg>
+    <div class="map__labels">
+      <span class="map__label" data-pin-label="0" style="left:10%;   top:28.8%">Málaga Airport <em>· 55 min</em></span>
+      <span class="map__label" data-pin-label="1" style="left:45%;   top:51.5%">Marbella <em>· 18 min</em></span>
+      <span class="map__label" data-pin-label="2" style="left:75%;   top:45.4%">Estepona <em>· 9 min</em></span>
+      <span class="map__label map__label--home" data-pin-label="3" style="left:87.2%; top:66.2%">Solara Residence</span>
+    </div>
+  </div>
+  <div class="dragstrip" data-drag data-cursor="Drag">
+    <div class="dragstrip__track" data-drag-track>
+      <div class="media dragstrip__item" data-img="plan-1"><div class="media__inner"></div><span>Masterplan — north court</span></div>
+      <div class="media dragstrip__item" data-img="plan-2"><div class="media__inner"></div><span>Pool deck</span></div>
+      <div class="media dragstrip__item" data-img="plan-3"><div class="media__inner"></div><span>Entry gate</span></div>
+      <div class="media dragstrip__item" data-img="plan-4"><div class="media__inner"></div><span>Garden path</span></div>
+      <div class="media dragstrip__item" data-img="plan-5"><div class="media__inner"></div><span>Rooftop solarium</span></div>
+    </div>
+    <span class="dragstrip__hint">Drag to see more</span>
+  </div>
+</section>
+<!-- ───────────────────────────────────────────────── F. RESIDENCE TYPES (horizontal) -->
+<section class="types" id="residences" data-section data-tone="light" data-label="Residences">
+  <div class="types__pin">
+    <div class="types__head">
+      <span class="kicker">Three typologies</span>
+      <h2 class="display">Choose your<br>ground</h2>
+    </div>
+    <div class="types__track" data-types-track>
+      <article class="type" data-cursor="View">
+        <div class="media type__media" data-img="type-1"><div class="media__inner"></div></div>
+        <div class="type__meta">
+          <span class="type__idx">01</span>
+          <h3 class="display">Ground + Basement</h3>
+          <dl>
+            <div><dt>Bedrooms</dt><dd>3</dd></div>
+            <div><dt>Area</dt><dd>178 — 202 m²</dd></div>
+          </dl>
+          <p>A private lower level with its own light well, opening directly onto the garden.</p>
+          <a href="#" class="btn btn--line" data-magnetic>Explore ground + basement</a>
+        </div>
+      </article>
+      <article class="type" data-cursor="View">
+        <div class="media type__media" data-img="type-2"><div class="media__inner"></div></div>
+        <div class="type__meta">
+          <span class="type__idx">02</span>
+          <h3 class="display">Ground Floor</h3>
+          <dl>
+            <div><dt>Bedrooms</dt><dd>2</dd></div>
+            <div><dt>Area</dt><dd>97 — 104 m²</dd></div>
+          </dl>
+          <p>Step from the living room onto your terrace, and from the terrace into the communal gardens.</p>
+          <a href="#" class="btn btn--line" data-magnetic>Explore ground floor</a>
+        </div>
+      </article>
+      <article class="type" data-cursor="View">
+        <div class="media type__media" data-img="type-3"><div class="media__inner"></div></div>
+        <div class="type__meta">
+          <span class="type__idx">03</span>
+          <h3 class="display">Penthouse Duplex</h3>
+          <dl>
+            <div><dt>Bedrooms</dt><dd>2 — 3</dd></div>
+            <div><dt>Area</dt><dd>124 — 243 m²</dd></div>
+          </dl>
+          <p>Two floors crowned by a private rooftop solarium with an uninterrupted line to the sea.</p>
+          <a href="#" class="btn btn--line" data-magnetic>Explore penthouses</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ── ARCH WIPE → dark ── -->
+<div class="wipe" data-wipe style="--wipe-to:#101826; --wipe-ink:#fff" aria-hidden="true">
+  <div class="wipe__dome">
+    <svg class="wipe__type" viewBox="0 0 1000 210" preserveAspectRatio="xMidYMin meet">
+      <defs><path id="domeArc3" d="M 30,200 A 520,300 0 0 1 970,200" fill="none"/></defs>
+      <text text-anchor="middle"><textPath href="#domeArc3" startOffset="50%">What you share</textPath></text>
+    </svg>
+  </div>
+</div>
+<!-- ───────────────────────────────────────────────── G. AMENITIES (pinned) -->
+<section class="amenities" id="amenities" data-section data-tone="dark" data-label="Amenities">
+  <div class="amenities__pin">
+    <!-- one photograph per amenity, crossfaded by the list -->
+    <div class="amenities__shots">
+      <div class="media media--fill" data-img="am-1" data-amshot><div class="media__inner"></div></div>
+      <div class="media media--fill" data-img="am-2" data-amshot><div class="media__inner"></div></div>
+      <div class="media media--fill" data-img="am-3" data-amshot><div class="media__inner"></div></div>
+      <div class="media media--fill" data-img="am-4" data-amshot><div class="media__inner"></div></div>
+      <div class="media media--fill" data-img="am-5" data-amshot><div class="media__inner"></div></div>
+      <div class="amenities__scrim"></div>
+    </div>
+    <span class="chip amenities__chip" data-amchip>Gated community</span>
+    <nav class="amlist amenities__list" data-amlist aria-label="Amenities">
+      <button type="button">Gated community</button>
+      <button type="button">Swimming pool</button>
+      <button type="button">Parking area</button>
+      <button type="button">Spa &amp; gym</button>
+      <button type="button">Landscaping</button>
+    </nav>
+    <p class="amenities__line" data-split>Instead of corridors, walking paths connect the
+      residences — making Solara feel closer to a group of private homes than a standard
+      apartment building.</p>
+    <a class="ring amenities__ring" href="#" data-open-modal data-magnetic>
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" stroke-dasharray="52 26"/></svg>
+      <span>Book a call now</span>
+    </a>
+  </div>
+</section>
+<!-- ───────────────────────────────────────────────── H. LIVING / INTERIORS -->
+<section class="living" data-section data-tone="light" data-label="Living">
+  <header class="living__head">
+    <span class="kicker" data-fade>Inside</span>
+    <h2 class="display" data-split>Finished, then<br>left alone</h2>
+  </header>
+  <div class="gallery">
+    <div class="media gallery__item" data-img="int-1" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+    <div class="media gallery__item"                     data-img="int-2" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+    <div class="media gallery__item"                     data-img="int-3" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+    <div class="media gallery__item" data-img="int-4" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+    <div class="media gallery__item"                     data-img="int-5" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+    <div class="media gallery__item" data-img="int-6" data-reveal data-cursor="View"><div class="media__inner"></div></div>
+  </div>
+  <div class="specs">
+    <div class="specs__col">
+      <span class="kicker">Standard</span>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Underfloor heating throughout</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Zoned climate automation</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Smart lock access</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Electrically adjustable aluminium shutters</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Recessed linear lighting, dimmable</span></li>
+      </ul>
+    </div>
+    <div class="specs__col">
+      <span class="kicker">Optional</span>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Private terrace jacuzzi</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>EV charging point</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Photovoltaic panels</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Fitted wine store</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12.5 L9.5 18 L20 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" data-tick/></svg><span>Outdoor summer kitchen</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- ───────────────────────────────────────────────── I. ARCHITECTURE / CREDITS -->
+<section class="arch" data-section data-tone="light" data-label="Architecture">
+  <!-- giant word tracks across the section as it passes -->
+  <div class="drift-wrap arch__titlewrap">
+    <h2 class="mega drift arch__title" data-drift="-30">Architecture</h2>
+  </div>
+  <blockquote class="arch__quote display" data-split>
+    “Clean contemporary lines, held down by Mediterranean weight and texture.”
+  </blockquote>
+  <div class="arch__grid">
+    <div class="arch__col" data-fade>
+      <span class="kicker">Crafted to endure</span>
+      <p>Natural stone façades, chosen for how they weather rather than how they photograph on handover day.</p>
+    </div>
+    <div class="arch__col" data-fade>
+      <span class="kicker">Light &amp; flow</span>
+      <p>Terraces, solariums and full-height openings that keep the inside and the outside on speaking terms.</p>
+    </div>
+    <div class="arch__col" data-fade>
+      <span class="kicker">A private sanctuary</span>
+      <p>Paths, not corridors. You arrive at a door, not at a landing shared with eleven other doors.</p>
+    </div>
+  </div>
+  <div class="arch__logos">
+    <span data-logo>Weyers &amp; Marín · Architects</span>
+    <span data-logo>Solara Desarrollos S.L.</span>
+    <span data-logo>Unreal Estate Group</span>
+  </div>
+  <p class="arch__status" data-fade>All permits secured and construction licence active · Completion 2027</p>
+</section>
+<!-- ── ARCH WIPE → plum, the closing transition ── -->
+<div class="wipe" data-wipe style="--wipe-to:var(--plum); --wipe-ink:#fff" aria-hidden="true">
+  <div class="wipe__dome">
+    <svg class="wipe__type" viewBox="0 0 1000 210" preserveAspectRatio="xMidYMin meet">
+      <defs><path id="domeArc4" d="M 30,200 A 520,300 0 0 1 970,200" fill="none"/></defs>
+      <text text-anchor="middle"><textPath href="#domeArc4" startOffset="50%">Sea views from every terrace</textPath></text>
+    </svg>
+    <svg class="wipe__mark" viewBox="0 0 64 64" fill="none">
+      <g stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M32 8 C 27 18, 27 22, 32 30 C 37 22, 37 18, 32 8 Z"/>
+        <path d="M32 56 C 27 46, 27 42, 32 34 C 37 42, 37 46, 32 56 Z"/>
+        <path d="M8 32 C 18 27, 22 27, 30 32 C 22 37, 18 37, 8 32 Z"/>
+        <path d="M56 32 C 46 27, 42 27, 34 32 C 42 37, 46 37, 56 32 Z"/>
+        <path d="M15 15 C 24 18, 27 21, 29 29 C 21 27, 18 24, 15 15 Z"/>
+        <path d="M49 49 C 40 46, 37 43, 35 35 C 43 37, 46 40, 49 49 Z"/>
+        <path d="M49 15 C 46 24, 43 27, 35 29 C 37 21, 40 18, 49 15 Z"/>
+        <path d="M15 49 C 18 40, 21 37, 29 35 C 27 43, 24 46, 15 49 Z"/>
+      </g>
+    </svg>
+  </div>
+</div>
+<!-- ───────────────────────────────────────────────── J. FINAL CTA -->
+<section class="final" data-section data-tone="dark" data-label="Enquire">
+  <div class="media media--fill" data-img="final" data-final-media><div class="media__inner"></div></div>
+  <div class="final__scrim"></div>
+  <div class="final__inner">
+    <h2 class="display" data-split>Come and stand<br>on the roof</h2>
+    <button class="btn btn--solid btn--lg" data-open-modal data-magnetic>Book a call</button>
+  </div>
+</section>
+</main>
+<!-- ───────────────────────────────────────────────── K. FOOTER -->
+<footer class="footer" id="contact" data-section data-tone="dark" data-label="Contact">
+  <div class="footer__top">
+    <div class="footer__brand">
+      <svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <circle cx="60" cy="60" r="44" stroke="currentColor" stroke-width="2"/>
+        <path d="M60 16 L60 104" stroke="currentColor" stroke-width="2"/>
+        <path d="M16 60 C 38 38, 82 38, 104 60" stroke="currentColor" stroke-width="2"/>
+        <path d="M16 60 C 38 82, 82 82, 104 60" stroke="currentColor" stroke-width="2"/>
+      </svg>
+      <p class="display">A place to<br>return to</p>
+    </div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <span class="kicker">Sales office</span>
+        <a href="https://maps.google.com/?q=Avenida+Litoral,+29680+Estepona,+M%C3%A1laga,+Spain" target="_blank" rel="noopener">Avenida Litoral, 29680<br>Estepona, Málaga, Spain</a>
+      </div>
+      <div class="footer__col">
+        <span class="kicker">Speak to us</span>
+        <a href="tel:+34655408648">+34 655 408 648</a>
+        <a href="mailto:sales@solara-residence.com">sales@solara-residence.com</a>
+      </div>
+      <div class="footer__col">
+        <span class="kicker">Follow</span>
+        <a href="#" class="link-wipe">LinkedIn</a>
+        <a href="#" class="link-wipe">Facebook</a>
+        <a href="#" class="link-wipe">Instagram</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bot">
+    <span>©2026 Solara Residence. All rights reserved.</span>
+    <div class="footer__legal">
+      <a href="#" class="link-wipe">Privacy policy</a>
+      <a href="#" class="link-wipe">Terms of use</a>
+    </div>
+    <a href="#top" class="footer__top-link link-wipe" data-magnetic>Back to top ↑</a>
+  </div>
+</footer>
+<!-- ═══════════════════════════════════════════════════════ L. BOOK A CALL MODAL -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Book a call">
+  <div class="modal__scrim" data-close-modal></div>
+  <div class="modal__panel">
+    <button class="modal__close" data-close-modal aria-label="Close">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 10 L30 30 M30 10 L10 30" stroke="currentColor" stroke-width="1.2"/></svg>
+    </button>
+    <div class="modal__body" data-modal-state="form">
+      <span class="kicker">Book a call</span>
+      <h2 class="display">Tell us when<br>suits you</h2>
+      <form id="callForm" novalidate>
+        <label class="field"><span>Name</span><input type="text" name="name" required autocomplete="name"></label>
+        <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email"></label>
+        <label class="field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <label class="field"><span>Message</span><textarea name="message" rows="3"></textarea></label>
+        <label class="consent">
+          <input type="checkbox" name="consent" required>
+          <i></i>
+          <span>I agree to the processing of my data in line with the <a href="#">privacy policy</a>.</span>
+        </label>
+        <button type="submit" class="btn btn--solid btn--full" data-magnetic>
+          <span data-btn-label>Send request</span>
+        </button>
+        <p class="form__error" data-form-error hidden></p>
+      </form>
+    </div>
+    <div class="modal__body modal__body--success" data-modal-state="success" hidden>
+      <svg class="modal__tick" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1"/>
+        <path d="M19 33 L28 42 L45 22" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h2 class="display">We've received<br>your request</h2>
+      <p>Our sales manager will read it personally and reply within one business day.</p>
+      <button class="btn btn--line" data-close-modal data-magnetic>Close</button>
+    </div>
+  </div>
+</div>
+<!-- ═══════════════════════════════════════════════════════ COOKIE BANNER -->
+<div class="cookie" id="cookie" aria-hidden="true">
+  <span class="cookie__script" aria-hidden="true">Cookies</span>
+  <p>This website uses cookies to ensure you get the best experience on the website.</p>
+  <div class="cookie__actions">
+    <button data-cookie="accept">Accept</button>
+    <i>/</i>
+    <button data-cookie="decline">Decline</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://unpkg.com/split-type@0.3.4/umd/index.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
